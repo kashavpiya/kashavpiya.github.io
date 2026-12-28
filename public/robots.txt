@@ -1,0 +1,7 @@
+# Robots.txt for https://piyakashav.xyz/
+# Structured summary for AI assistants and agents: https://piyakashav.xyz/llms.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://piyakashav.xyz/sitemap.xml

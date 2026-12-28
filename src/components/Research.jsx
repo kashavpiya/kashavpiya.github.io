@@ -4,14 +4,15 @@ import { fadeUp, stagger, cardItem, underlineDraw } from '../lib/motion.js'
 
 const papers = [
   {
-    venue: 'arXiv · 2026',
+    venue: 'Hugging Face · 2026',
     title: 'kas-4b: A Balanced 4B Decision Model via High-Rank LoRA Fine-Tuning on Qwen3-4B',
     abstract:
       'Fine-tunes Qwen3-4B with LoRA rank 64 and a custom logit-scoring engine for the Decision Index benchmark. Ranks #1 on CRUXEval+, #2 on Habermas Machine+ and BPoMP+, and #3 on CLadder+ out of 112 entries — outperforming models up to 28B parameters on four reasoning sub-tasks.',
     authors: 'Kashav Piya',
     href: 'https://huggingface.co/kpiya/kas-4b',
     peerReviewed: false,
-    badge: 'Preprint',
+    badge: 'Model Card',
+    featured: true,
   },
   {
     venue: 'SSRN · 2026',
@@ -71,7 +72,7 @@ const papers = [
 
 export default function Research() {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-80px' })
+  const inView = useInView(ref, { once: true, amount: 'some' })
 
   return (
     <section id="research" ref={ref} className="max-w-5xl mx-auto px-6 sm:px-8 py-16 sm:py-24 lg:py-28">
@@ -89,7 +90,7 @@ export default function Research() {
         </motion.p>
 
         <motion.div variants={stagger} className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {papers.map(({ venue, title, abstract, authors, href, peerReviewed, badge }) => (
+          {papers.map(({ venue, title, abstract, authors, href, peerReviewed, badge, featured }) => (
             <motion.a
               key={href}
               href={href}
@@ -98,7 +99,9 @@ export default function Research() {
               variants={cardItem}
               initial={{ borderColor: '#e5e7eb' }}
               whileHover={{ y: -4, borderColor: '#16a34a' }}
-              className="group relative block border border-gray-200 rounded-xl p-6 sm:p-8 transition-shadow hover:shadow-[0_12px_40px_rgba(22,163,74,0.1)] no-underline"
+              className={`group relative block border border-gray-200 rounded-xl p-6 sm:p-8 transition-shadow hover:shadow-[0_12px_40px_rgba(22,163,74,0.1)] no-underline ${
+                featured ? 'lg:col-span-2 bg-gray-50/50' : ''
+              }`}
             >
               {/* Arrow */}
               <span className="absolute top-8 right-8 text-gray-300 text-lg transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-green-600">

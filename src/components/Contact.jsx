@@ -10,7 +10,7 @@ const EMAILJS_KEY      = 'uoM9ushoeBXEVbAaS'
 export default function Contact() {
   const ref = useRef(null)
   const formRef = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-80px' })
+  const inView = useInView(ref, { once: true, amount: 'some' })
   const [status, setStatus] = useState('idle') // idle | sending | sent | error
 
   const handleSubmit = async (e) => {
