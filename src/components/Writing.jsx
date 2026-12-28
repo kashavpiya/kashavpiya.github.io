@@ -16,17 +16,11 @@ const pieces = [
     desc: 'How AI is reshaping legal tech, marketing, and healthcare right now, with real companies and real numbers.',
     href: '/artifacts/byte-sized-newsletter',
   },
-  {
-    tag: 'Discussion',
-    title: 'AI Bias in Legal Services',
-    desc: 'What responsible AI looks like in legal marketing when you\'re the only one checking — and the peer conversation it sparked.',
-    href: '/artifacts/discussion-post',
-  },
 ]
 
 export default function Writing() {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-80px' })
+  const inView = useInView(ref, { once: true, amount: 'some' })
 
   return (
     <section id="writing" ref={ref} className="max-w-5xl mx-auto px-6 sm:px-8 py-16 sm:py-24 lg:py-28">
@@ -35,6 +29,9 @@ export default function Writing() {
         <motion.p variants={fadeUp} className="text-xs font-bold tracking-[0.2em] uppercase text-green-600 mb-4">
           Writing
         </motion.p>
+        <motion.h2 variants={fadeUp} className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-tight mb-3">
+          Selected writing
+        </motion.h2>
         <motion.div variants={underlineDraw} style={{ originX: 0 }} className="h-0.5 w-16 bg-green-600 mb-14" />
 
         <motion.div variants={stagger} className="flex flex-col gap-4">

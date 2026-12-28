@@ -8,8 +8,8 @@ export default function Hero() {
   })
 
   return (
-    <section className="min-h-screen flex items-center pt-24 pb-16">
-      <div className="max-w-5xl mx-auto px-6 sm:px-8 w-full relative">
+    <section className="relative min-h-screen flex items-center pt-24 pb-20">
+      <div className="max-w-5xl mx-auto px-6 sm:px-8 w-full">
 
         {/* Name */}
         <motion.h1
@@ -57,11 +57,12 @@ export default function Hero() {
           </a>
         </motion.div>
 
-        {/* Scroll indicator */}
-        <div className="hidden sm:flex absolute bottom-8 left-8 items-center gap-3 text-gray-400">
-          <div className="w-px h-10 bg-gray-200" />
-          <span className="text-[10px] font-semibold tracking-[0.2em] uppercase">Scroll to explore</span>
-        </div>
+      </div>
+
+      {/* Scroll indicator */}
+      <div className="hidden sm:flex absolute bottom-8 left-1/2 -translate-x-1/2 w-full max-w-5xl px-8 items-center gap-3 text-gray-400 pointer-events-none">
+        <div className="w-px h-8 bg-gray-200" />
+        <span className="text-[10px] font-semibold tracking-[0.2em] uppercase">Scroll to explore</span>
       </div>
     </section>
   )

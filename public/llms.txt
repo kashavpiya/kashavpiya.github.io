@@ -1,0 +1,39 @@
+# Kashav Piya
+
+> AI practitioner, researcher, and open-source AI builder specializing in speech-to-text (STT), text-to-speech (TTS), voice AI systems, LLM evaluation, and practical AI agents.
+
+Kashav Piya is an AI Associate at Walker Advertising, a Computer Science graduate from Augustana College ('23), and an M.S. in Artificial Intelligence student at Indiana Wesleyan University. His work centers on artificial intelligence - especially speech and voice AI (speech-to-text, text-to-speech, and bias mitigation in voice assistants) - alongside open-source AI tooling, model fine-tuning, retrieval-augmented generation (RAG), and AI agents.
+
+## Core Areas of Expertise
+- **Speech & Voice AI:** Speech-to-text (STT), text-to-speech (TTS), voice assistant pipelines, and equal data selection to reduce gender, racial, and accent bias in voice models.
+- **Open-Source AI:** Passionate advocate and builder of open-source AI models, lightweight developer utilities, and reproducible evaluation tools.
+- **LLM Fine-Tuning & Evaluation:** High-rank LoRA fine-tuning, reasoning-effort / overthinking analysis, model upgrade diffing, and custom logit-scoring engines.
+- **Applied AI Systems:** AI agents, RAG pipelines, workflow automation (n8n), Claude, Supabase, and Python.
+
+## Selected Research & Publications
+- *kas-4b: A Balanced 4B Decision Model via High-Rank LoRA Fine-Tuning on Qwen3-4B* (2026) - Kashav Piya. Ranks #1 on CRUXEval+, #2 on Habermas Machine+ and BPoMP+, and #3 on CLadder+ out of 112 entries. [Hugging Face](https://huggingface.co/kpiya/kas-4b)
+- *Overthinking Hurts Most When Humans Disagree: Reasoning Effort and Annotator Agreement in Subjective LLM Classification* (SSRN, 2026) - Kashav Piya. [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7331298)
+- *From Deep Learning to Real-World Surveillance: A Case Study of Flock Safety's Automated License Plate Recognition Network* (SSRN, 2026) - Kashav Piya. [SSRN](https://dx.doi.org/10.2139/ssrn.7240498)
+- *Addressing the Selection Bias in Voice Assistance: Training Voice Assistance Model in Python with Equal Data Selection* (arXiv, 2023) - Kashav Piya, Srijal Shrestha, Cameran Frank, Estephanos Jebessa, Tauheed Khan Mohd. Open-source Python voice assistant training focused on fairness and equal data selection. [arXiv](https://arxiv.org/abs/2301.00646)
+- *Are the Internet Connections at Augustana College Good Enough for Student Productivity?* (ICDSST, 2023, peer-reviewed) - Kashav Piya.
+- *Virtual Reality: The Answer to the Future of Gaming* (ARSSS Conference, 2022, peer-reviewed) - Tauheed Khan Mohd, Kashav Piya, Noah Rettig.
+- *IoT in Health Care Industry: A Promising Prospect* (IEEE, 2021, peer-reviewed) - Kashav Piya et al. [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/9666731/)
+
+## Featured AI Projects & Open Source
+- **kas-4b:** Fine-tuned Qwen3-4B decision model submitted to Decision Index 0.3 - [Model](https://huggingface.co/kpiya/kas-4b) | [GitHub](https://github.com/kashavpiya/kas-4b) | [Results](https://piyakashav.xyz/artifacts/kas-4b)
+- **Ask me anything:** Streaming AI agent trained on Kashav's professional background (n8n, Claude Haiku 4.5, LangChain, React) - [Try it](https://piyakashav.xyz/artifacts/chat)
+- **overthink:** Zero-dependency CLI measuring reasoning-effort Pareto frontiers and Overthinking Tax - [GitHub](https://github.com/kashavpiya/overthink)
+- **driftdiff:** `git diff` for LLM model upgrades across cost, latency, JSON validity, and behavior - [GitHub](https://github.com/kashavpiya/driftdiff)
+- **context-diet:** Turn-0 token flamegraph and dead-weight MCP/skill auditor for AI coding agents - [GitHub](https://github.com/kashavpiya/context-diet)
+- **ruleburn:** Automated rule ablation and token-ROI bisector for `CLAUDE.md` / `AGENTS.md` / `SKILL.md` - [GitHub](https://github.com/kashavpiya/ruleburn)
+
+## Selected Writing
+- [Explaining Neural Networks, Simply](https://piyakashav.xyz/artifacts/neural-networks)
+- [Byte-Sized AI - Issue 6](https://piyakashav.xyz/artifacts/byte-sized-newsletter)
+
+## Links
+- Portfolio: https://piyakashav.xyz/
+- Interactive Chat Agent: https://piyakashav.xyz/artifacts/chat
+- GitHub: https://github.com/kashavpiya
+- LinkedIn: https://www.linkedin.com/in/kashavpiya/
+- Contact: kashavpiya23@gmail.com

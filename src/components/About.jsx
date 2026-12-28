@@ -3,13 +3,13 @@ import { motion, useInView } from 'framer-motion'
 import { fadeUp, stagger, underlineDraw } from '../lib/motion.js'
 
 const stats = [
-  { num: '2+', label: 'Published papers\nas first author' },
+  { num: '6', label: 'First-author papers\n& preprints' },
   { num: '3+', label: 'Years of\nexperience' },
 ]
 
 export default function About() {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-80px' })
+  const inView = useInView(ref, { once: true, amount: 'some' })
 
   return (
     <section id="about" ref={ref} className="max-w-5xl mx-auto px-6 sm:px-8 py-16 sm:py-24 lg:py-28">
@@ -43,19 +43,19 @@ export default function About() {
           {/* Right: bio */}
           <motion.div variants={fadeUp} className="text-gray-500 text-base leading-relaxed space-y-4 pt-2">
             <p>
-              I'm an AI Associate building automation and AI systems that augment how people work —
-              not replace them. Tools like n8n, Claude, and Supabase are means to an end: less
-              friction, more focus on what humans do best.
+              I'm an AI Associate building automation and open-source AI systems that augment how
+              people work — not replace them. My primary interests sit in voice AI (speech-to-text
+              and text-to-speech), model evaluation, and lightweight tools people can inspect and run.
             </p>
             <p>
-              I've published research as first author in IEEE and arXiv — including work on
-              mitigating bias in voice AI and responsible IoT design in healthcare. I bring that
-              same grounding to the systems I build: RAG pipelines, intelligent agents, and
+              I've authored research across IEEE, arXiv, and SSRN — including work on mitigating
+              selection bias in voice assistants and responsible IoT design in healthcare. I bring
+              that same grounding to the systems I build: RAG pipelines, intelligent agents, and
               workflow automations that are explainable and purposeful.
             </p>
             <p>
-              I believe AI is most valuable when it's built with intention — solving real problems
-              transparently, with humans staying in the loop.
+              I believe AI is most valuable when it's open, grounded, and built with intention —
+              solving real problems transparently, with humans staying in the loop.
             </p>
             <a
               href="#contact"
