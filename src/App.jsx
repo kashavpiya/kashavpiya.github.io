@@ -2,7 +2,6 @@ import { Routes, Route, Navigate } from 'react-router-dom'
 import Home from './pages/Home.jsx'
 import Artifacts from './pages/Artifacts.jsx'
 import NexoraStory from './pages/NexoraStory.jsx'
-import Chat from './pages/Chat.jsx'
 import FlockSafetyReport from './pages/FlockSafetyReport.jsx'
 import NeuralNetworks from './pages/NeuralNetworks.jsx'
 import DiscussionPost from './pages/DiscussionPost.jsx'
@@ -16,7 +15,6 @@ export default function App() {
       <Route path="/" element={<Home />} />
       <Route path="/artifacts" element={<Artifacts />} />
       <Route path="/artifacts/nexora-story" element={<NexoraStory />} />
-      <Route path="/artifacts/chat" element={<Chat />} />
       <Route path="/artifacts/flock-safety" element={<FlockSafetyReport />} />
       <Route path="/artifacts/neural-networks" element={<NeuralNetworks />} />
       <Route path="/artifacts/discussion-post" element={<DiscussionPost />} />

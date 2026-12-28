@@ -102,12 +102,9 @@ export default function Artifacts() {
                   Powered by an AI agent trained on my professional background.
                 </p>
                 <div className="flex items-center gap-3">
-                  <Link
-                    to="/artifacts/chat"
-                    className="inline-block text-xs font-semibold px-4 py-2 rounded-md border bg-gray-900 text-white border-gray-900 hover:bg-green-600 hover:border-green-600 transition-colors"
-                  >
-                    Open Chat →
-                  </Link>
+                  <span className="inline-block text-xs font-semibold px-3 py-1.5 rounded-md border border-gray-200 bg-gray-50 text-gray-400">
+                    Offline (archived)
+                  </span>
                   <button
                     onClick={() => setShowModal(true)}
                     className="text-xs font-medium text-gray-400 hover:text-green-600 transition-colors"

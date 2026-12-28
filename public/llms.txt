@@ -21,7 +21,6 @@ Kashav Piya is an AI Associate at Walker Advertising, a Computer Science graduat
 
 ## Featured AI Projects & Open Source
 - **kas-4b:** Fine-tuned Qwen3-4B decision model submitted to Decision Index 0.3 - [Model](https://huggingface.co/kpiya/kas-4b) | [GitHub](https://github.com/kashavpiya/kas-4b) | [Results](https://piyakashav.xyz/artifacts/kas-4b)
-- **Ask me anything:** Streaming AI agent trained on Kashav's professional background (n8n, Claude Haiku 4.5, LangChain, React) - [Try it](https://piyakashav.xyz/artifacts/chat)
 - **overthink:** Zero-dependency CLI measuring reasoning-effort Pareto frontiers and Overthinking Tax - [GitHub](https://github.com/kashavpiya/overthink)
 - **driftdiff:** `git diff` for LLM model upgrades across cost, latency, JSON validity, and behavior - [GitHub](https://github.com/kashavpiya/driftdiff)
 - **context-diet:** Turn-0 token flamegraph and dead-weight MCP/skill auditor for AI coding agents - [GitHub](https://github.com/kashavpiya/context-diet)
@@ -33,7 +32,6 @@ Kashav Piya is an AI Associate at Walker Advertising, a Computer Science graduat
 
 ## Links
 - Portfolio: https://piyakashav.xyz/
-- Interactive Chat Agent: https://piyakashav.xyz/artifacts/chat
 - GitHub: https://github.com/kashavpiya
 - LinkedIn: https://www.linkedin.com/in/kashavpiya/
 - Contact: kashavpiya23@gmail.com

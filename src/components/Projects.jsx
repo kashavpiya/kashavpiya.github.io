@@ -32,30 +32,6 @@ function Kas4bPreview() {
   )
 }
 
-function ChatPreview() {
-  return (
-    <div className="h-44 bg-gradient-to-br from-gray-50 via-white to-green-50/60 border-b border-gray-100 p-6 flex flex-col justify-between">
-      <div className="flex items-center justify-between">
-        <span className="inline-flex items-center gap-1.5 text-[10px] font-bold tracking-[0.16em] uppercase text-green-700 bg-green-50 border border-green-100 px-2.5 py-1 rounded">
-          <span className="w-1.5 h-1.5 rounded-full bg-green-500" />
-          Live Streaming Agent
-        </span>
-        <span className="text-[10px] font-semibold tracking-wide uppercase text-gray-400">
-          n8n · Claude · RAG
-        </span>
-      </div>
-      <div className="space-y-2 text-xs">
-        <div className="ml-auto max-w-[78%] bg-gray-900 text-white px-3 py-2 rounded-xl rounded-br-sm shadow-sm">
-          What does Kashav focus on?
-        </div>
-        <div className="max-w-[85%] bg-white border border-gray-200/80 text-gray-600 px-3 py-2 rounded-xl rounded-bl-sm shadow-sm">
-          Voice AI, open-source tooling, LLM evals, and RAG agents.
-        </div>
-      </div>
-    </div>
-  )
-}
-
 function OverthinkPreview() {
   const levels = [
     { effort: 'none', tok: '0 tok', width: '8%', opt: true },
@@ -132,19 +108,12 @@ const projects = [
   {
     preview: <Kas4bPreview />,
     name: 'kas-4b',
+    featured: true,
     desc: 'Fine-tuned 4B decision model submitted to Decision Index 0.3. Ranks #1 on CRUXEval+, #2 on Habermas Machine+ and BPoMP+, and #3 on CLadder+ out of 112 global entries — beating models up to 28B.',
     links: [
       { label: 'Model ↗', href: 'https://huggingface.co/kpiya/kas-4b', primary: true },
       { label: 'GitHub', href: 'https://github.com/kashavpiya/kas-4b', primary: false },
       { label: 'Results', href: '/artifacts/kas-4b', primary: false, internal: true },
-    ],
-  },
-  {
-    preview: <ChatPreview />,
-    name: 'Ask me anything',
-    desc: 'AI agent trained on my professional background. Built with n8n, Claude Haiku 4.5, and LangChain — streams responses in real time via a custom React frontend.',
-    links: [
-      { label: 'Try it ↗', href: '/artifacts/chat', primary: true, internal: true },
     ],
   },
   {
@@ -185,12 +154,14 @@ export default function Projects() {
         </motion.p>
 
         <motion.div variants={stagger} className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {projects.map(({ preview, name, desc, links }) => (
+          {projects.map(({ preview, name, desc, links, featured }) => (
             <motion.div
               key={name}
               variants={cardItem}
               whileHover={{ y: -4 }}
-              className="border border-gray-200 rounded-xl overflow-hidden bg-white hover:shadow-[0_16px_48px_rgba(0,0,0,0.08)] transition-shadow"
+              className={`border border-gray-200 rounded-xl overflow-hidden bg-white hover:shadow-[0_16px_48px_rgba(0,0,0,0.08)] transition-shadow ${
+                featured ? 'lg:col-span-2' : ''
+              }`}
             >
               {preview}
 
