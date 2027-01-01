@@ -21,6 +21,8 @@ Kashav Piya is an AI Associate at Walker Advertising, a Computer Science graduat
 
 ## Featured AI Projects & Open Source
 - **kas-4b:** Fine-tuned Qwen3-4B decision model submitted to Decision Index 0.3 - [Model](https://huggingface.co/kpiya/kas-4b) | [GitHub](https://github.com/kashavpiya/kas-4b) | [Results](https://piyakashav.xyz/artifacts/kas-4b)
+- **Nepali Voice (NeuTTS Mini 1, RC3):** Experimental Nepali text-to-speech fine-tune trained on 40 hours of speech, designed for offline CPU synthesis after setup, with pronunciation tools and reproducible Mac and Android benchmarks. [Model and audio examples](https://huggingface.co/kpiya/neutts-mini-1-nepali) | [GitHub](https://github.com/kashavpiya/neutts-mini-1-nepali) | [Benchmarks and limitations](https://github.com/kashavpiya/neutts-mini-1-nepali/blob/main/BENCHMARKS.md)
+- **Take Map:** MIT-licensed, browser-local voiceover studio using TinyASR WebAssembly to match and score recorded script takes in 25 languages, with WAV, SRT and VTT exports — no audio upload. [Live app](https://takemap.piyakashav.xyz) | [GitHub](https://github.com/kashavpiya/takemap) | [Demo](https://github.com/kashavpiya/takemap/releases/tag/v0.2.0)
 - **overthink:** Zero-dependency CLI measuring reasoning-effort Pareto frontiers and Overthinking Tax - [GitHub](https://github.com/kashavpiya/overthink)
 - **driftdiff:** `git diff` for LLM model upgrades across cost, latency, JSON validity, and behavior - [GitHub](https://github.com/kashavpiya/driftdiff)
 - **context-diet:** Turn-0 token flamegraph and dead-weight MCP/skill auditor for AI coding agents - [GitHub](https://github.com/kashavpiya/context-diet)

@@ -104,6 +104,76 @@ function DriftdiffPreview() {
   )
 }
 
+function NepaliTtsPreview() {
+  const benchmarks = [
+    { device: 'M5 Pro Mac', rtf: '0.082', width: '8.2%' },
+    { device: 'Android phone', rtf: '0.554', width: '55.4%' },
+  ]
+  return (
+    <div className="h-44 bg-gradient-to-br from-gray-50 via-white to-green-50/60 border-b border-gray-100 p-5 sm:p-6 flex flex-col justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-1">
+        <span className="text-[10px] font-bold tracking-[0.12em] uppercase text-green-700 bg-green-50 border border-green-100 px-2.5 py-1 rounded">
+          NeuTTS Mini 1 · RC3
+        </span>
+        <span className="text-[10px] font-semibold uppercase text-gray-500">Offline CPU</span>
+      </div>
+      <div className="space-y-1.5">
+        <div className="flex flex-wrap justify-between gap-1 text-[10px] text-gray-500">
+          <span>RC2 CLI wall real-time factor</span>
+          <span>Lower is faster</span>
+        </div>
+        <div className="space-y-2 font-mono text-[11px]">
+          {benchmarks.map(({ device, rtf, width }) => (
+            <div key={device} className="flex items-center gap-2">
+              <span className="w-24 shrink-0 text-gray-600">{device}</span>
+              <div className="relative flex-1 h-2 bg-gray-100 rounded-full overflow-hidden">
+                <div className="h-full rounded-full bg-green-500" style={{ width }} />
+              </div>
+              <span className="w-12 shrink-0 text-right font-semibold text-green-700">{rtf}</span>
+            </div>
+          ))}
+        </div>
+        <p className="text-[10px] text-gray-500">Below 1 means faster than audio playback.</p>
+      </div>
+    </div>
+  )
+}
+
+function TakeMapPreview() {
+  const lines = [
+    { number: '01', text: 'Welcome to the studio.', status: '2 takes', recorded: true },
+    { number: '02', text: 'Let’s begin the recording.', status: '1 take', recorded: true },
+    { number: '03', text: 'Thanks for listening.', status: 'Missing', recorded: false },
+  ]
+  return (
+    <div className="h-44 bg-gradient-to-br from-gray-50 via-white to-green-50/60 border-b border-gray-100 p-5 sm:p-6 flex flex-col justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-1">
+        <span className="text-[10px] font-bold tracking-[0.12em] uppercase text-green-700 bg-green-50 border border-green-100 px-2.5 py-1 rounded">
+          TinyASR · WebAssembly
+        </span>
+        <span className="text-[10px] font-semibold uppercase text-gray-500">25 languages</span>
+      </div>
+      <div className="bg-white border border-gray-200/80 rounded-lg p-2.5 shadow-sm">
+        <div className="flex justify-between gap-2 mb-1.5 text-[10px] text-gray-500">
+          <span>Sample script</span>
+          <span className="font-semibold text-green-700">2 of 3 recorded</span>
+        </div>
+        <div className="divide-y divide-gray-100">
+          {lines.map(({ number, text, status, recorded }) => (
+            <div key={number} className="flex items-center gap-2 py-1 text-[11px]">
+              <span className="text-gray-400 font-mono shrink-0">{number}</span>
+              <span className="text-gray-700 truncate flex-1">{text}</span>
+              <span className={`shrink-0 font-semibold ${recorded ? 'text-green-700' : 'text-amber-700'}`}>
+                {status}
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  )
+}
+
 const projects = [
   {
     preview: <Kas4bPreview />,
@@ -114,6 +184,26 @@ const projects = [
       { label: 'Model ↗', href: 'https://huggingface.co/kpiya/kas-4b', primary: true },
       { label: 'GitHub', href: 'https://github.com/kashavpiya/kas-4b', primary: false },
       { label: 'Results', href: '/artifacts/kas-4b', primary: false, internal: true },
+    ],
+  },
+  {
+    preview: <NepaliTtsPreview />,
+    name: 'Nepali Voice · NeuTTS Mini 1',
+    desc: 'Experimental Nepali text-to-speech fine-tune trained on 40 hours of speech. Runs offline on CPU after setup, with a Nepali pronunciation frontend, reproducible Mac and Android benchmarks, and documented limitations.',
+    links: [
+      { label: 'Listen & model ↗', href: 'https://huggingface.co/kpiya/neutts-mini-1-nepali', primary: true },
+      { label: 'GitHub', href: 'https://github.com/kashavpiya/neutts-mini-1-nepali', primary: false },
+      { label: 'Benchmarks', href: 'https://github.com/kashavpiya/neutts-mini-1-nepali/blob/main/BENCHMARKS.md', primary: false },
+    ],
+  },
+  {
+    preview: <TakeMapPreview />,
+    name: 'Take Map',
+    desc: 'Open-source, local-first voiceover studio powered by TinyASR in WebAssembly. Records script lines in any order, matches and scores takes across 25 languages, and exports stitched WAV audio with synchronized SRT/VTT captions — without uploading audio.',
+    links: [
+      { label: 'Try live ↗', href: 'https://takemap.piyakashav.xyz', primary: true },
+      { label: 'GitHub', href: 'https://github.com/kashavpiya/takemap', primary: false },
+      { label: 'Demo video', href: 'https://github.com/kashavpiya/takemap/releases/tag/v0.2.0', primary: false },
     ],
   },
   {
@@ -150,7 +240,7 @@ export default function Projects() {
         </motion.h2>
         <motion.div variants={underlineDraw} style={{ originX: 0 }} className="h-0.5 w-16 bg-green-600 mb-4" />
         <motion.p variants={fadeUp} className="text-gray-500 text-base mb-14 max-w-lg">
-          Independent AI builds and open-source research.
+          Independent AI builds, speech research, and open-source developer tools.
         </motion.p>
 
         <motion.div variants={stagger} className="grid grid-cols-1 lg:grid-cols-2 gap-6">
